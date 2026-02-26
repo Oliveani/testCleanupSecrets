@@ -3,6 +3,7 @@ package com.govalta.helloworld.controller;
 import com.govalta.helloworld.service.MessageService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
+import java.util.List;
 
 @RestController
 @RequestMapping("/api/greeting")
@@ -13,6 +14,12 @@ public class GreetingController {
 
     @GetMapping
     public GreetingResponse getGreeting(@RequestParam(defaultValue = "World") String name) {
+        String message = messageService.generateMessage("Hello", name);
+        return new GreetingResponse(message);
+    }
+
+    @PostMapping
+    public GreetingResponse customGreeting(@RequestBody GreetingRequest request) {
         String message = messageService.generateMessage(
             request.getGreetingType(), 
             request.getName());
@@ -26,13 +33,7 @@ public class GreetingController {
 
     @GetMapping("/count")
     public int getMessageCount() {
-        return messageService.getMessageCount(
-    @PostMapping
-    public GreetingResponse customGreeting(@RequestBody GreetingRequest request) {
-        String message = String.format("%s, %s!", 
-            request.getGreetingType(), 
-            request.getName());
-        return new GreetingResponse(message);
+        return messageService.getMessageCount();
     }
 
     static class GreetingRequest {
