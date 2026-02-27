@@ -1,0 +1,104 @@
+=== Rebase Editor Debug Log ===
+Todo file: C:/working/newMcod/secretCleanupTest/.git/rebase-merge/git-rebase-todo
+
+Original content:
+pick b91bd2b Add database configuration with API keys
+pick 98a5cb5 Add production environment variables
+pick 5b0582d Add legacy database configuration class
+pick 53e48f4 Add production application properties
+pick 19d687a Add YAML and properties configuration files
+pick a1e5732 Add deployment script and UAT environment file
+pick 48eff88 Add Django settings configuration
+pick f487cca Add comprehensive secret cleanup guide and documentation
+pick 9710706 Add greeting controller with GET and POST endpoints
+pick a44abb6 Add MessageService layer and integrate with GreetingController
+pick 1d0ae14 Add unit tests for MessageService
+pick d3fe3b1 Update application configuration and README with API documentation
+pick ae508cc Fix GreetingController code structure and add missing import
+
+# Rebase 3ac2514..ae508cc onto 3ac2514 (13 commands)
+#
+# Commands:
+# p, pick <commit> = use commit
+# r, reword <commit> = use commit, but edit the commit message
+# e, edit <commit> = use commit, but stop for amending
+# s, squash <commit> = use commit, but meld into previous commit
+# f, fixup [-C | -c] <commit> = like "squash" but keep only the previous
+#                    commit's log message, unless -C is used, in which case
+#                    keep only this commit's message; -c is same as -C but
+#                    opens the editor
+# x, exec <command> = run command (the rest of the line) using shell
+# b, break = stop here (continue rebase later with 'git rebase --continue')
+# d, drop <commit> = remove commit
+# l, label <label> = label current HEAD with a name
+# t, reset <label> = reset HEAD to a label
+# m, merge [-C <commit> | -c <commit>] <label> [# <oneline>]
+#         create a merge commit using the original merge commit's
+#         message (or the oneline, if no original merge commit was
+#         specified); use -c <commit> to reword the commit message
+# u, update-ref <ref> = track a placeholder for the <ref> to be updated
+#                       to this position in the new commits. The <ref> is
+#                       updated at the end of the rebase
+#
+# These lines can be re-ordered; they are executed from top to bottom.
+#
+# If you remove a line here THAT COMMIT WILL BE LOST.
+#
+# However, if you remove everything, the rebase will be aborted.
+#
+
+
+Replaced: pick b91bd2b -> e b91bd2b
+Replaced: pick 98a5cb5 -> e 98a5cb5
+Replaced: pick 5b0582d -> e 5b0582d
+Replaced: pick 53e48f4 -> e 53e48f4
+Replaced: pick 19d687a -> e 19d687a
+Replaced: pick a1e5732 -> e a1e5732
+Replaced: pick 48eff88 -> e 48eff88
+
+Modified content:
+e b91bd2b Add database configuration with API keys
+e 98a5cb5 Add production environment variables
+e 5b0582d Add legacy database configuration class
+e 53e48f4 Add production application properties
+e 19d687a Add YAML and properties configuration files
+e a1e5732 Add deployment script and UAT environment file
+e 48eff88 Add Django settings configuration
+pick f487cca Add comprehensive secret cleanup guide and documentation
+pick 9710706 Add greeting controller with GET and POST endpoints
+pick a44abb6 Add MessageService layer and integrate with GreetingController
+pick 1d0ae14 Add unit tests for MessageService
+pick d3fe3b1 Update application configuration and README with API documentation
+pick ae508cc Fix GreetingController code structure and add missing import
+
+# Rebase 3ac2514..ae508cc onto 3ac2514 (13 commands)
+#
+# Commands:
+# p, pick <commit> = use commit
+# r, reword <commit> = use commit, but edit the commit message
+# e, edit <commit> = use commit, but stop for amending
+# s, squash <commit> = use commit, but meld into previous commit
+# f, fixup [-C | -c] <commit> = like "squash" but keep only the previous
+#                    commit's log message, unless -C is used, in which case
+#                    keep only this commit's message; -c is same as -C but
+#                    opens the editor
+# x, exec <command> = run command (the rest of the line) using shell
+# b, break = stop here (continue rebase later with 'git rebase --continue')
+# d, drop <commit> = remove commit
+# l, label <label> = label current HEAD with a name
+# t, reset <label> = reset HEAD to a label
+# m, merge [-C <commit> | -c <commit>] <label> [# <oneline>]
+#         create a merge commit using the original merge commit's
+#         message (or the oneline, if no original merge commit was
+#         specified); use -c <commit> to reword the commit message
+# u, update-ref <ref> = track a placeholder for the <ref> to be updated
+#                       to this position in the new commits. The <ref> is
+#                       updated at the end of the rebase
+#
+# These lines can be re-ordered; they are executed from top to bottom.
+#
+# If you remove a line here THAT COMMIT WILL BE LOST.
+#
+# However, if you remove everything, the rebase will be aborted.
+#
+
